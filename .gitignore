@@ -3,3 +3,11 @@ __pycache__/
 *.pyc
 .DS_Store
 key.json
+
+# Large model files
+bert_train_results/checkpoint-800/
+bert_train_results/best_model/model.safetensors
+bert_train_results/checkpoint-800/optimizer.pt
+tfidf/lr/model.pkl
+tfidf/lr/vectorizer.pkl
+tfidf/svm/model.pkl

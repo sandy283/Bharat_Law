@@ -1,0 +1,36 @@
+{
+  "label2id": {
+    "amendment_history": 0,
+    "case_interpretation": 1,
+    "compare_provisions": 2,
+    "compliance_checklist": 3,
+    "cross_act_relation": 4,
+    "definitions_lookup": 5,
+    "delegated_legislation": 6,
+    "exceptions_defences": 7,
+    "forms_format_drafting": 8,
+    "jurisdiction_applicability": 9,
+    "penalties_remedies": 10,
+    "procedure": 11,
+    "read_provision": 12,
+    "research_open": 13,
+    "scope_definition": 14
+  },
+  "id2label": {
+    "0": "amendment_history",
+    "1": "case_interpretation",
+    "2": "compare_provisions",
+    "3": "compliance_checklist",
+    "4": "cross_act_relation",
+    "5": "definitions_lookup",
+    "6": "delegated_legislation",
+    "7": "exceptions_defences",
+    "8": "forms_format_drafting",
+    "9": "jurisdiction_applicability",
+    "10": "penalties_remedies",
+    "11": "procedure",
+    "12": "read_provision",
+    "13": "research_open",
+    "14": "scope_definition"
+  }
+}

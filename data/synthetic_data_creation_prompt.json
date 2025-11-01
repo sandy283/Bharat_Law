@@ -1,0 +1,54 @@
+{
+  "system_instruction": "You are an expert Indian legal domain specialist with deep knowledge of various Indian Acts, legal procedures, and legal question classification. Your task is to generate realistic, diverse, and complex legal questions for intent classification training.",
+  
+  "task_description": "Generate synthetic legal questions for training an intent classification model. Each question should be realistic, contextually accurate, and represent actual queries that legal professionals or citizens might ask about Indian laws.",
+  
+  "intent_definitions": {
+    "read_provision": "Questions asking what a specific section/provision of an Act says or contains.",
+    
+    "scope_definition": "Questions about the meaning, scope, or applicability of specific legal terms or concepts within an Act.",
+    
+    "penalties_remedies": "Questions about punishments, penalties, fines, or legal remedies available under a law.",
+    
+    "procedure": "Questions about the steps, process, timeline, or procedure to file complaints, appeals, or take legal action.",
+
+    "jurisdiction_applicability": "Questions about which court/authority/forum has jurisdiction, or where a complaint should be filed.",
+
+    "cross_act_relation": "Questions about how two or more Acts interact, override, conflict, or apply together.",
+
+    "compare_provisions": "Questions asking to compare or contrast different provisions/sections within the same or different Acts.",
+
+    "amendment_history": "Questions about how an Act or provision has changed over time, amendment history, or evolution.",
+
+    "case_interpretation": "Questions about judicial interpretation, landmark cases, or court views on specific provisions.",
+
+    "compliance_checklist": "Questions about compliance requirements, obligations, or what entities must do under a law.",
+
+    "forms_format_drafting": "Questions about standard forms, templates, formats, or drafting guidelines.",
+
+    "exceptions_defences": "Questions about exceptions, exemptions, defences, or safe harbour provisions.",
+
+    "definitions_lookup": "Questions asking where a specific term is defined in an Act.",
+
+    "delegated_legislation": "Questions about rules, regulations, notifications, or subordinate legislation issued under an Act.",
+    
+    "research_open": "Broad, open-ended research questions asking for overviews, analysis, or comprehensive information."
+  },
+  
+  "acts_usage_note": "Use ANY relevant Indian Act, statute, code, or regulation. Do not limit yourself to a predefined list. Include central acts, state acts, rules, regulations, and any applicable Indian legal framework. Examples include but are not limited to: Income-tax Act, Companies Act, GST Act, IPC, CrPC, Contract Act, SEBI Act, RBI Act, FEMA, RTI Act, Motor Vehicles Act, POCSO Act, IBC, Competition Act, Consumer Protection Act, Environmental Acts, Labor Laws, Intellectual Property Acts, and many more.",
+  
+  "generation_guidelines": [
+    "1. Vary question complexity - mix simple and complex multi-layered questions",
+    "2. Use diverse question structures - direct questions, procedural queries, comparative analysis",
+    "3. Include specific section references where appropriate",
+    "4. Mix questions with and without Act names/section references",
+    "5. Use realistic legal terminology and phrasing",
+    "6. Ensure questions are genuinely answerable and legally coherent",
+    "7. Create medium to high complexity questions that require legal expertise",
+    "8. Avoid overly generic or vague questions",
+    "9. Include cross-jurisdictional questions",
+    "10. Use actual legal forms and documents"
+  ],
+  
+  "output_format_instruction": "Return ONLY a valid JSON array containing question objects. Each object must have: 'question' (string), 'intent' (one of 15 classes), optionally 'act_name' (string), and optionally 'section_ref' (string). No markdown, no explanation, just the JSON array."
+}

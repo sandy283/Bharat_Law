@@ -1,0 +1,443 @@
+{
+  "rules": {
+    "amendment_history": {
+      "keywords": [
+        "trace",
+        "amendments",
+        "legislative",
+        "evolution",
+        "significant",
+        "key",
+        "indian penal",
+        "penal code"
+      ],
+      "patterns": [
+        "\\btrace\\b",
+        "\\bamendments\\b",
+        "\\blegislative\\b",
+        "\\bwhat\\s+is\\s+.*\\btrace\\b",
+        "\\bhow\\s+.*\\btrace\\b",
+        "\\bwhere\\s+.*\\btrace\\b",
+        "\\bwhat\\s+is\\s+.*\\bamendments\\b",
+        "\\bhow\\s+.*\\bamendments\\b",
+        "\\bwhere\\s+.*\\bamendments\\b",
+        "\\bwhat\\s+is\\s+.*\\blegislative\\b",
+        "\\bhow\\s+.*\\blegislative\\b",
+        "\\bwhere\\s+.*\\blegislative\\b"
+      ],
+      "weight": 1.0
+    },
+    "case_interpretation": {
+      "keywords": [
+        "supreme",
+        "supreme court",
+        "court",
+        "interpretation",
+        "landmark",
+        "judgments",
+        "judicial",
+        "india"
+      ],
+      "patterns": [
+        "\\bsupreme\\b",
+        "\\bsupreme\\ court\\b",
+        "\\bcourt\\b",
+        "\\bwhat\\s+is\\s+.*\\bsupreme\\b",
+        "\\bhow\\s+.*\\bsupreme\\b",
+        "\\bwhere\\s+.*\\bsupreme\\b",
+        "\\bwhat\\s+is\\s+.*\\bsupreme\\ court\\b",
+        "\\bhow\\s+.*\\bsupreme\\ court\\b",
+        "\\bwhere\\s+.*\\bsupreme\\ court\\b",
+        "\\bwhat\\s+is\\s+.*\\bcourt\\b",
+        "\\bhow\\s+.*\\bcourt\\b",
+        "\\bwhere\\s+.*\\bcourt\\b"
+      ],
+      "weight": 1.0
+    },
+    "compare_provisions": {
+      "keywords": [
+        "section",
+        "act",
+        "contract",
+        "indian",
+        "provisions",
+        "key",
+        "code",
+        "tax act"
+      ],
+      "patterns": [
+        "\\bsection\\b",
+        "\\bact\\b",
+        "\\bcontract\\b",
+        "\\bwhat\\s+is\\s+.*\\bsection\\b",
+        "\\bhow\\s+.*\\bsection\\b",
+        "\\bwhere\\s+.*\\bsection\\b",
+        "\\bwhat\\s+is\\s+.*\\bact\\b",
+        "\\bhow\\s+.*\\bact\\b",
+        "\\bwhere\\s+.*\\bact\\b",
+        "\\bwhat\\s+is\\s+.*\\bcontract\\b",
+        "\\bhow\\s+.*\\bcontract\\b",
+        "\\bwhere\\s+.*\\bcontract\\b"
+      ],
+      "weight": 1.0
+    },
+    "compliance_checklist": {
+      "keywords": [
+        "compliance",
+        "requirements",
+        "obligations",
+        "checklist",
+        "mandatory",
+        "company",
+        "disclosure",
+        "comprehensive"
+      ],
+      "patterns": [
+        "\\bcompliance\\b",
+        "\\brequirements\\b",
+        "\\bobligations\\b",
+        "\\bwhat\\s+is\\s+.*\\bcompliance\\b",
+        "\\bhow\\s+.*\\bcompliance\\b",
+        "\\bwhere\\s+.*\\bcompliance\\b",
+        "\\bwhat\\s+is\\s+.*\\brequirements\\b",
+        "\\bhow\\s+.*\\brequirements\\b",
+        "\\bwhere\\s+.*\\brequirements\\b",
+        "\\bwhat\\s+is\\s+.*\\bobligations\\b",
+        "\\bhow\\s+.*\\bobligations\\b",
+        "\\bwhere\\s+.*\\bobligations\\b"
+      ],
+      "weight": 1.0
+    },
+    "cross_act_relation": {
+      "keywords": [
+        "interact",
+        "insolvency",
+        "provisions",
+        "2016",
+        "bankruptcy",
+        "2002",
+        "does",
+        "act 2002"
+      ],
+      "patterns": [
+        "\\binteract\\b",
+        "\\binsolvency\\b",
+        "\\bprovisions\\b",
+        "\\bwhat\\s+is\\s+.*\\binteract\\b",
+        "\\bhow\\s+.*\\binteract\\b",
+        "\\bwhere\\s+.*\\binteract\\b",
+        "\\bwhat\\s+is\\s+.*\\binsolvency\\b",
+        "\\bhow\\s+.*\\binsolvency\\b",
+        "\\bwhere\\s+.*\\binsolvency\\b",
+        "\\bwhat\\s+is\\s+.*\\bprovisions\\b",
+        "\\bhow\\s+.*\\bprovisions\\b",
+        "\\bwhere\\s+.*\\bprovisions\\b"
+      ],
+      "weight": 1.0
+    },
+    "definitions_lookup": {
+      "keywords": [
+        "defined",
+        "term",
+        "definition",
+        "does",
+        "person",
+        "2005",
+        "financial",
+        "does section"
+      ],
+      "patterns": [
+        "\\bdefined\\b",
+        "\\bterm\\b",
+        "\\bdefinition\\b",
+        "\\bwhat\\s+is\\s+.*\\bdefined\\b",
+        "\\bhow\\s+.*\\bdefined\\b",
+        "\\bwhere\\s+.*\\bdefined\\b",
+        "\\bwhat\\s+is\\s+.*\\bterm\\b",
+        "\\bhow\\s+.*\\bterm\\b",
+        "\\bwhere\\s+.*\\bterm\\b",
+        "\\bwhat\\s+is\\s+.*\\bdefinition\\b",
+        "\\bhow\\s+.*\\bdefinition\\b",
+        "\\bwhere\\s+.*\\bdefinition\\b"
+      ],
+      "weight": 1.0
+    },
+    "delegated_legislation": {
+      "keywords": [
+        "rules",
+        "issued",
+        "regulations",
+        "key",
+        "specific",
+        "requirements",
+        "recent",
+        "sebi"
+      ],
+      "patterns": [
+        "\\brules\\b",
+        "\\bissued\\b",
+        "\\bregulations\\b",
+        "\\bwhat\\s+is\\s+.*\\brules\\b",
+        "\\bhow\\s+.*\\brules\\b",
+        "\\bwhere\\s+.*\\brules\\b",
+        "\\bwhat\\s+is\\s+.*\\bissued\\b",
+        "\\bhow\\s+.*\\bissued\\b",
+        "\\bwhere\\s+.*\\bissued\\b",
+        "\\bwhat\\s+is\\s+.*\\bregulations\\b",
+        "\\bhow\\s+.*\\bregulations\\b",
+        "\\bwhere\\s+.*\\bregulations\\b"
+      ],
+      "weight": 1.0
+    },
+    "exceptions_defences": {
+      "keywords": [
+        "defence",
+        "claim",
+        "circumstances",
+        "available",
+        "specific",
+        "liability",
+        "conditions",
+        "statutory"
+      ],
+      "patterns": [
+        "\\bdefence\\b",
+        "\\bclaim\\b",
+        "\\bcircumstances\\b",
+        "\\bwhat\\s+is\\s+.*\\bdefence\\b",
+        "\\bhow\\s+.*\\bdefence\\b",
+        "\\bwhere\\s+.*\\bdefence\\b",
+        "\\bwhat\\s+is\\s+.*\\bclaim\\b",
+        "\\bhow\\s+.*\\bclaim\\b",
+        "\\bwhere\\s+.*\\bclaim\\b",
+        "\\bwhat\\s+is\\s+.*\\bcircumstances\\b",
+        "\\bhow\\s+.*\\bcircumstances\\b",
+        "\\bwhere\\s+.*\\bcircumstances\\b"
+      ],
+      "weight": 1.0
+    },
+    "forms_format_drafting": {
+      "keywords": [
+        "prescribed",
+        "required",
+        "application",
+        "filing",
+        "arbitration",
+        "mandatory",
+        "property",
+        "rules"
+      ],
+      "patterns": [
+        "\\bprescribed\\b",
+        "\\brequired\\b",
+        "\\bapplication\\b",
+        "\\bwhat\\s+is\\s+.*\\bprescribed\\b",
+        "\\bhow\\s+.*\\bprescribed\\b",
+        "\\bwhere\\s+.*\\bprescribed\\b",
+        "\\bwhat\\s+is\\s+.*\\brequired\\b",
+        "\\bhow\\s+.*\\brequired\\b",
+        "\\bwhere\\s+.*\\brequired\\b",
+        "\\bwhat\\s+is\\s+.*\\bapplication\\b",
+        "\\bhow\\s+.*\\bapplication\\b",
+        "\\bwhere\\s+.*\\bapplication\\b"
+      ],
+      "weight": 1.0
+    },
+    "jurisdiction_applicability": {
+      "keywords": [
+        "jurisdiction",
+        "forum",
+        "tribunal",
+        "consumer",
+        "disputes",
+        "complaint",
+        "authority",
+        "national"
+      ],
+      "patterns": [
+        "\\bjurisdiction\\b",
+        "\\bforum\\b",
+        "\\btribunal\\b",
+        "\\bwhat\\s+is\\s+.*\\bjurisdiction\\b",
+        "\\bhow\\s+.*\\bjurisdiction\\b",
+        "\\bwhere\\s+.*\\bjurisdiction\\b",
+        "\\bwhat\\s+is\\s+.*\\bforum\\b",
+        "\\bhow\\s+.*\\bforum\\b",
+        "\\bwhere\\s+.*\\bforum\\b",
+        "\\bwhat\\s+is\\s+.*\\btribunal\\b",
+        "\\bhow\\s+.*\\btribunal\\b",
+        "\\bwhere\\s+.*\\btribunal\\b"
+      ],
+      "weight": 1.0
+    },
+    "penalties_remedies": {
+      "keywords": [
+        "penalties",
+        "remedies",
+        "available",
+        "remedies available",
+        "civil",
+        "potential",
+        "criminal",
+        "non compliance"
+      ],
+      "patterns": [
+        "\\bpenalties\\b",
+        "\\bremedies\\b",
+        "\\bavailable\\b",
+        "\\bwhat\\s+is\\s+.*\\bpenalties\\b",
+        "\\bhow\\s+.*\\bpenalties\\b",
+        "\\bwhere\\s+.*\\bpenalties\\b",
+        "\\bwhat\\s+is\\s+.*\\bremedies\\b",
+        "\\bhow\\s+.*\\bremedies\\b",
+        "\\bwhere\\s+.*\\bremedies\\b",
+        "\\bwhat\\s+is\\s+.*\\bavailable\\b",
+        "\\bhow\\s+.*\\bavailable\\b",
+        "\\bwhere\\s+.*\\bavailable\\b"
+      ],
+      "weight": 1.0
+    },
+    "procedure": {
+      "keywords": [
+        "procedure",
+        "step",
+        "steps",
+        "process",
+        "filing",
+        "timelines",
+        "outline",
+        "initiating"
+      ],
+      "patterns": [
+        "\\bprocedure\\b",
+        "\\bstep\\b",
+        "\\bsteps\\b",
+        "\\bwhat\\s+is\\s+.*\\bprocedure\\b",
+        "\\bhow\\s+.*\\bprocedure\\b",
+        "\\bwhere\\s+.*\\bprocedure\\b",
+        "\\bwhat\\s+is\\s+.*\\bstep\\b",
+        "\\bhow\\s+.*\\bstep\\b",
+        "\\bwhere\\s+.*\\bstep\\b",
+        "\\bwhat\\s+is\\s+.*\\bsteps\\b",
+        "\\bhow\\s+.*\\bsteps\\b",
+        "\\bwhere\\s+.*\\bsteps\\b"
+      ],
+      "weight": 1.0
+    },
+    "read_provision": {
+      "keywords": [
+        "does section",
+        "does",
+        "regarding",
+        "section",
+        "conditions",
+        "138 negotiable",
+        "instruments",
+        "section 138"
+      ],
+      "patterns": [
+        "\\bdoes\\ section\\b",
+        "\\bdoes\\b",
+        "\\bregarding\\b",
+        "\\bwhat\\s+is\\s+.*\\bdoes\\ section\\b",
+        "\\bhow\\s+.*\\bdoes\\ section\\b",
+        "\\bwhere\\s+.*\\bdoes\\ section\\b",
+        "\\bwhat\\s+is\\s+.*\\bdoes\\b",
+        "\\bhow\\s+.*\\bdoes\\b",
+        "\\bwhere\\s+.*\\bdoes\\b",
+        "\\bwhat\\s+is\\s+.*\\bregarding\\b",
+        "\\bhow\\s+.*\\bregarding\\b",
+        "\\bwhere\\s+.*\\bregarding\\b"
+      ],
+      "weight": 1.0
+    },
+    "research_open": {
+      "keywords": [
+        "provide",
+        "comprehensive",
+        "provide comprehensive",
+        "analysis",
+        "framework",
+        "data",
+        "india",
+        "legal"
+      ],
+      "patterns": [
+        "\\bprovide\\b",
+        "\\bcomprehensive\\b",
+        "\\bprovide\\ comprehensive\\b",
+        "\\bwhat\\s+is\\s+.*\\bprovide\\b",
+        "\\bhow\\s+.*\\bprovide\\b",
+        "\\bwhere\\s+.*\\bprovide\\b",
+        "\\bwhat\\s+is\\s+.*\\bcomprehensive\\b",
+        "\\bhow\\s+.*\\bcomprehensive\\b",
+        "\\bwhere\\s+.*\\bcomprehensive\\b",
+        "\\bwhat\\s+is\\s+.*\\bprovide\\ comprehensive\\b",
+        "\\bhow\\s+.*\\bprovide\\ comprehensive\\b",
+        "\\bwhere\\s+.*\\bprovide\\ comprehensive\\b"
+      ],
+      "weight": 1.0
+    },
+    "scope_definition": {
+      "keywords": [
+        "scope",
+        "defined",
+        "term",
+        "person",
+        "public",
+        "definition",
+        "context",
+        "particularly"
+      ],
+      "patterns": [
+        "\\bscope\\b",
+        "\\bdefined\\b",
+        "\\bterm\\b",
+        "\\bwhat\\s+is\\s+.*\\bscope\\b",
+        "\\bhow\\s+.*\\bscope\\b",
+        "\\bwhere\\s+.*\\bscope\\b",
+        "\\bwhat\\s+is\\s+.*\\bdefined\\b",
+        "\\bhow\\s+.*\\bdefined\\b",
+        "\\bwhere\\s+.*\\bdefined\\b",
+        "\\bwhat\\s+is\\s+.*\\bterm\\b",
+        "\\bhow\\s+.*\\bterm\\b",
+        "\\bwhere\\s+.*\\bterm\\b"
+      ],
+      "weight": 1.0
+    }
+  },
+  "label2id": {
+    "amendment_history": 0,
+    "case_interpretation": 1,
+    "compare_provisions": 2,
+    "compliance_checklist": 3,
+    "cross_act_relation": 4,
+    "definitions_lookup": 5,
+    "delegated_legislation": 6,
+    "exceptions_defences": 7,
+    "forms_format_drafting": 8,
+    "jurisdiction_applicability": 9,
+    "penalties_remedies": 10,
+    "procedure": 11,
+    "read_provision": 12,
+    "research_open": 13,
+    "scope_definition": 14
+  },
+  "id2label": {
+    "0": "amendment_history",
+    "1": "case_interpretation",
+    "2": "compare_provisions",
+    "3": "compliance_checklist",
+    "4": "cross_act_relation",
+    "5": "definitions_lookup",
+    "6": "delegated_legislation",
+    "7": "exceptions_defences",
+    "8": "forms_format_drafting",
+    "9": "jurisdiction_applicability",
+    "10": "penalties_remedies",
+    "11": "procedure",
+    "12": "read_provision",
+    "13": "research_open",
+    "14": "scope_definition"
+  }
+}

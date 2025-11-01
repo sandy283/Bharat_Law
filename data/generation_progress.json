@@ -1,0 +1,9 @@
+{
+  "total_generated": 10000,
+  "last_model_index": 0,
+  "model_usage": {
+    "gemini-2.5-pro": 5455,
+    "gemini-2.5-flash": 14540
+  },
+  "start_time": "2025-10-31T20:31:50.265709"
+}
